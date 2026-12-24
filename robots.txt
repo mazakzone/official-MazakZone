@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiran9568111.github.io/official-MazakZone/sitemap.xml
