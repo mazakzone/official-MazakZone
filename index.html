@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>official-MazakZone</title>
+  <meta name="description" content="A modern friends results dashboard">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2319211d'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23ddf783'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Akhilesh Tech Hub home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>official-<span class="brand-accent">MazakZone</span></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#">Home</a>
+      <a href="#friends">Friends</a>
+      <a href="#results">Results</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+        <span class="notification-dot"></span>
+      </button>
+      <button class="profile-button" type="button" aria-label="Open profile">
+        <span class="avatar">AK</span>
+        <span class="profile-copy"><strong>Akhilesh</strong><small>Student</small></span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Welcome back, Akhilesh</p>
+        <h1>Friends, progress<br>and <em>results.</em></h1>
+        <p class="hero-text">Keep track of your circle, celebrate achievements and stay connected with everyone in one place.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#friends">Explore friends <svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+          <button class="button secondary" type="button" id="addFriend">Add a friend <span>+</span></button>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Friends activity preview">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-card card-one">
+          <span class="mini-avatar purple">RS</span>
+          <div><small>Completed</small><strong>Web Design</strong></div>
+          <span class="trend">+12%</span>
+        </div>
+        <div class="floating-card card-two">
+          <span class="mini-avatar orange">AV</span>
+          <div><small>New friend</small><strong>Joined today</strong></div>
+        </div>
+        <div class="center-orb">
+          <div class="orb-ring"></div>
+          <span class="orb-avatar">AK</span>
+        </div>
+        <div class="person person-one"><span>RS</span></div>
+        <div class="person person-two"><span>AM</span></div>
+        <div class="person person-three"><span>NK</span></div>
+      </div>
+    </section>
+
+    <section class="stats" id="results">
+      <article>
+        <span class="stat-icon green">
+          <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <div><strong>128</strong><span>Friends</span></div>
+        <small class="up">+8 this week</small>
+      </article>
+      <article>
+        <span class="stat-icon yellow">
+          <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></svg>
+        </span>
+        <div><strong>24</strong><span>Achievements</span></div>
+        <small class="up">+3 this month</small>
+      </article>
+      <article>
+        <span class="stat-icon blue">
+          <svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 3 3 5-7"/></svg>
+        </span>
+        <div><strong>92%</strong><span>Progress</span></div>
+        <small class="up">+6.4% growth</small>
+      </article>
+    </section>
+
+    <section class="friends-section" id="friends">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Community</p>
+          <h2>Your friends</h2>
+        </div>
+        <a href="#">View all <svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+      </div>
+      <div class="friend-grid">
+        <article class="friend-card">
+          <div class="friend-top"><span class="friend-avatar purple">RS</span><span class="status"></span><button aria-label="Friend options">•••</button></div>
+          <h3>Riya Sharma</h3><p>UI/UX Designer</p>
+          <div class="friend-meta"><span>42 Projects</span><span>128 Followers</span></div>
+        </article>
+        <article class="friend-card">
+          <div class="friend-top"><span class="friend-avatar orange">AV</span><span class="status"></span><button aria-label="Friend options">•••</button></div>
+          <h3>Arjun Verma</h3><p>Frontend Developer</p>
+          <div class="friend-meta"><span>35 Projects</span><span>96 Followers</span></div>
+        </article>
+        <article class="friend-card">
+          <div class="friend-top"><span class="friend-avatar blue">NK</span><span class="status"></span><button aria-label="Friend options">•••</button></div>
+          <h3>Nisha Kapoor</h3><p>Product Manager</p>
+          <div class="friend-meta"><span>28 Projects</span><span>84 Followers</span></div>
+        </article>
+        <article class="friend-card">
+          <div class="friend-top"><span class="friend-avatar pink">AM</span><span class="status"></span><button aria-label="Friend options">•••</button></div>
+          <h3>Aman Malik</h3><p>Backend Developer</p>
+          <div class="friend-meta"><span>31 Projects</span><span>110 Followers</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Friend request sent</div>
+  <script src="script.js"></script>
+</body>
+</html>
