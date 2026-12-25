@@ -1,0 +1,12 @@
+{
+  "name": "official-MazakZone",
+  "short_name": "MazakZone",
+  "icons": [
+    {
+      "src": "official-mazakzone-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "display": "standalone"
+}
